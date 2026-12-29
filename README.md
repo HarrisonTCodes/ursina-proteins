@@ -10,6 +10,8 @@
 
 A Python package for rendering protein structures in 3D using [Ursina](https://www.ursinaengine.org/), as featured in [Ursina's sample projects](https://www.ursinaengine.org/samples.html).
 
+See also [Ursina Neuro](https://github.com/HarrisonTCodes/ursina-neuro), a sister package for rendering neurons and glia.
+
 ![Example proteins](./assets/example.png)
 
 ## Installation
