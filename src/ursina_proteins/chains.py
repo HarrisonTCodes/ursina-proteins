@@ -146,6 +146,8 @@ class ChainsEntity(Entity):
 
         super().__init__(model=helices_mesh, *args, **kwargs)
         self.coils_entity = Entity(model=coils_mesh, *args, **kwargs)
+        self.setLightOff()
+        self.coils_entity.setLightOff()
 
     @staticmethod
     def color_from_id(id: str) -> Color:
