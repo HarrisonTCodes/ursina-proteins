@@ -16,7 +16,7 @@ def main():
         path.join(base_dir, "..", "assets", "insulin.pdb"),
         shader=lit_with_shadows_shader,
     )
-    light = DirectionalLight(position=(1000, 1000, 1000))
+    light = DirectionalLight(position=(1000, 1000, -1000))
     light.look_at(protein.atoms_entity)
 
     toggle_atoms_button = Button(
